@@ -79,20 +79,23 @@ const applications = [
         <div>
           <h3>It can burn</h3>
           <p>
-            Lithium cells can go into thermal runaway. Fires like the January 2025 one at the Moss Landing storage
-            plant in California are pushing states and towns to restrict new projects.
+            Lithium cells can go into thermal runaway. Fires started by lithium batteries, such as the January 2025
+            Moss Landing fire in California, are pushing states and towns to restrict new lithium projects.
           </p>
         </div>
         <div>
           <h3>It runs out too soon</h3>
           <p>
-            Lithium-ion gets expensive beyond about four hours of storage, well short of a full evening and night on
-            a solar-heavy grid.
+            Lithium-ion is optimized for up to four hours of storage, well short of a full evening and night on a
+            solar-heavy grid.
           </p>
         </div>
         <div>
           <h3>It wears out</h3>
-          <p>Every charge cycle costs a little capacity, so systems hold less energy each year.</p>
+          <p>
+            Cycling lithium systems degrades energy capacity, leading to warranty limitations and decreased capacity
+            year over year.
+          </p>
         </div>
       </div>
       <div class="day">
@@ -134,14 +137,14 @@ const applications = [
     <div class="wrap how-grid">
       <div>
         <h2 id="how-h">How a vanadium flow battery works</h2>
-        <p class="lede">
+        <p class="how-p">
           Energy is stored in two tanks of liquid electrolyte. Pumps move the liquid through a cell stack, where
-          vanadium ions trade electrons across a thin membrane.
+          vanadium ions react to produce electric power and shuttle protons across a thin membrane.
         </p>
         <p class="how-p">
-          Charging and discharging only change the vanadium's charge state, so nothing in the chemistry wears out.
-          Each state has its own color, which is why the electrolyte visibly shifts as the battery fills. Need more
-          hours of storage? Use bigger tanks.
+          Because flow batteries store energy in a liquid, cycling degradation is minuscule compared to non-flow
+          technologies such as lithium, lead and sodium. Each vanadium charge state displays a different color, so
+          the electrolyte visibly shifts as the battery cycles. Need more hours of storage? Use bigger tanks.
         </p>
       </div>
       <dl class="states" aria-label="Vanadium charge states and their colors">
@@ -239,8 +242,8 @@ const applications = [
           Electric Cooperative have awarded GridFlow a contract for 80&nbsp;kWh of vanadium flow battery storage.
         </p>
         <p class="pilot-p">
-          GridFlow has also received the New Mexico Advanced Energy Award from the state Economic Development
-          Department.
+          GridFlow has received the New Mexico Advanced Energy Award from the state Economic Development Department
+          to pursue advanced research related to vanadium batteries.
         </p>
       </div>
     </div>
@@ -534,6 +537,8 @@ const applications = [
   }
   .how-p {
     margin-top: 16px;
+    font-size: 1.125rem;
+    line-height: 1.6;
     color: var(--muted);
   }
   .states {

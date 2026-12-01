@@ -13,28 +13,24 @@ const uses = [
     name: "Renewable generation and the grid",
     assets: ["Utility-scale solar and wind", "Electric co-ops", "Substations"],
     text: "Grid scale energy storage that shifts solar and wind output into the evening peak and overnight hours. Long duration battery storage gives utilities dependable capacity from renewable energy, without the fire risk that is slowing lithium-ion siting.",
-    focus: true,
   },
   {
     id: "data-centers",
     name: "Data centers",
     assets: ["AI and hyperscale campuses", "Critical computing"],
     text: "Data center energy storage that manages demand peaks and adds hours of stored energy alongside UPS and standby generation. For AI data centers, a water-based battery can sit close to the load without adding fire risk to the building.",
-    focus: true,
   },
   {
     id: "industrial",
     name: "Industrial facilities",
     assets: ["Steel", "Semiconductor", "Chemical plants"],
     text: "Industrial energy storage for peak shaving and demand-charge management, with enough duration to carry critical operations through outages and price spikes.",
-    focus: true,
   },
   {
     id: "oil-gas",
     name: "Oil and gas",
     assets: ["Electric frac", "Water transfer", "Remote production"],
     text: "Oilfield energy storage that buffers variable loads and cuts generator runtime and fuel use. Electric frac battery storage and remote production sites in the Permian Basin can run cleaner and quieter with fewer engines on site.",
-    focus: true,
   },
   {
     id: "remote",
@@ -88,7 +84,6 @@ const uses = [
             <li class="use" id={use.id}>
               <div class="use-head">
                 <h3>{use.name}</h3>
-                {use.focus && <span class="pill">Go-to-market focus</span>}
               </div>
               <p class="assets">{use.assets.join(" · ")}</p>
               <p class="value">{use.text}</p>
@@ -191,17 +186,6 @@ const uses = [
     font-size: 1.3125rem;
     font-weight: 700;
     font-stretch: 108%;
-  }
-  .pill {
-    font-size: 0.75rem;
-    font-weight: 650;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-    color: var(--blue);
-    border: 1.5px solid currentColor;
-    border-radius: 999px;
-    padding: 3px 10px;
-    white-space: nowrap;
   }
   .assets {
     margin-top: 10px;
